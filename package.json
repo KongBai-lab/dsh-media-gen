@@ -1,0 +1,14 @@
+{
+  "name": "dsh-media-gen",
+  "version": "0.1.7",
+  "private": true,
+  "description": "DSH 图像生成插件：智谱 GLM-Image / CogView 与火山 Seedream，提示词由 agent 适配；结果落盘并最多返回 6 张 / <1 MB 的图片附件，超出只回文件路径。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    }
+  },
+  "license": "MIT"
+}
